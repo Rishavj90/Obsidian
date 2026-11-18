@@ -1,1 +1,10 @@
-{}
+{
+  "showInlineTitle": false,
+  "readableLineLength": false,
+  "pdfExportSettings": {
+    "pageSize": "Tabloid",
+    "landscape": true,
+    "margin": "2",
+    "downscalePercent": 100
+  }
+}

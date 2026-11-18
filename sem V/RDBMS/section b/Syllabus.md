@@ -1,0 +1,4 @@
+[[Database Security]]: Types of Security, Control Measures, DB security and DBA, Access protection, Discretionary Access Control based on Granting and Revoking privileges. User Creation and Management in SQL: Creating a user, Assigning and Removing User Privileges, Creating and Assigning Roles.
+[[Concurrency control]]: Introduction, Concurrency, Problems due to concurrency, ACID Properties, Schedule, Serializability. Serial, Non-serial and Conflict-Serializable Schedule
+[[Transaction processing]]: Locks, Types of Locks: Binary and Two Phase Locking, Variations of Two Phase Locking. Deadlock: Deadlock Prevention Techniques, Deadlock Detection and Recovery. Database Recovery Concepts.
+[[Big Data]]: Types of data, elements, role of parallel and distributed computing

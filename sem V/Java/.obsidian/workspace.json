@@ -6,7 +6,6 @@
       {
         "id": "d20af0d035778550",
         "type": "tabs",
-        "dimension": 74.11575562700965,
         "children": [
           {
             "id": "2a84926a7367e783",
@@ -14,39 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "section a/Inheritance.md",
+                "file": "section b/IO.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Inheritance"
-            },
-            "group": "210177f1b36fced9"
-          }
-        ]
-      },
-      {
-        "id": "d8bbbf5710fe2b5d",
-        "type": "tabs",
-        "dimension": 25.884244372990356,
-        "children": [
+              "title": "IO"
+            }
+          },
           {
-            "id": "4fd62b6cef0c8904",
+            "id": "57427e04ee082b05",
             "type": "leaf",
             "state": {
-              "type": "outline",
+              "type": "markdown",
               "state": {
-                "file": "section a/Inheritance.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "file": "flowchart.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-list",
-              "title": "Outline of Inheritance"
-            },
-            "group": "210177f1b36fced9"
+              "icon": "lucide-file",
+              "title": "flowchart"
+            }
+          },
+          {
+            "id": "7484e9f84d960cc4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "section b/JDBC programming.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "JDBC programming"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -108,7 +112,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e4a1c3a3a9a73daa",
@@ -124,8 +129,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "section a/Exception Handling.md",
-                "collapseAll": false,
+                "file": "section b/JDBC programming.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -186,7 +191,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "section a/Exception Handling.md",
+                "file": "section b/JDBC programming.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,35 +200,37 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "canvas:Create new canvas": true,
+      "daily-notes:Open today's daily note": true,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": true,
+      "bases:Create new base": true
     }
   },
-  "active": "2a84926a7367e783",
+  "active": "7484e9f84d960cc4",
   "lastOpenFiles": [
-    "section a/Introduction to Classes.md",
-    "section a/Introduction to Java.md",
     "section b/JDBC programming.md",
+    "section b/Applets and Graphics.md",
+    "io_flowchart.md",
+    "flowchart.md",
     "section b/IO.md",
     "section b/Multithreading.md",
-    "section a/Exception Handling.md",
-    "section a/Inheritance.md",
-    "section b/Applets and Graphics.md",
     "section b/section b.md",
+    "section a/Inheritance.md",
+    "section a/Introduction to Classes.md",
+    "section a/Introduction to Java.md",
+    "section a/Exception Handling.md",
     "Untitled.canvas",
     "Untitled.base",
     "section a/section a.md",

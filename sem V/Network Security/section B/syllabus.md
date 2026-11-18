@@ -1,0 +1,3 @@
+[[Introduction]]: Introduction in Cyber Crime and Cyber law. Approaches for cybercrime investigation, Cyber evidence, Cyber Ethics, Cyber Terror. An Overview of Information Technology Act, 2000.
+[[Digital Forensics]]: History and challenges, Type of Digital Forensics, Forensic Psychology and Criminal Profiling for cybercrimes. Current Tools of Computer Forensics & Data recovery Network Forensics: Tracing IP addresses and e-mail header investigations, Malware, Detection of DOS/DDoS attacks, Botnets, Identity Theft, SPAM.
+[[Image Forensics]]: History of Digital Image Forgery, Types of Digital Image Forgery attacks, Classification of digital image forgery detection techniques, Localization of image forgery Case Study: Cyber Crimes in India

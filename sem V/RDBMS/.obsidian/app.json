@@ -1,3 +1,5 @@
 {
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "alwaysUpdateLinks": true,
+  "readableLineLength": true
 }

@@ -1,6 +1,5 @@
 # Solana Local Wallet, Devnet & Explorer: Study Notes
 
-> Compiled from a learning session on local wallets, BIP39 passphrases, devnet, faucets, airdrops, and Solana Explorer.
 
 ## Table of Contents
 
