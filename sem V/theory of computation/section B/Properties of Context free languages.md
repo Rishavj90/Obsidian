@@ -143,7 +143,7 @@ flowchart TD
 | **Derivation depth** | $2n - 1$ for length $n$ | $n$ for length $n$ |
 | **Primary application** | CYK algorithm, pumping lemma | Real-time PDA, top-down parsing |
 | **Conversion difficulty** | Straightforward, mechanical | Requires left-recursion elimination |
-| **Size blowup** | $O(|G|^2)$ | $O(|G|^3)$ from CNF, exponential worst-case |
+| **Size blowup** | $O((G)^2)$ | $O((G)^3)$ from CNF; exponential in the worst case |
 
 ### Relationship Diagram
 

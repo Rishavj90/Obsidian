@@ -1,39 +1,4 @@
 # PL/SQL — Packages, Triggers, and Database Objects
-## Detailed DBMS Exam Notes
-
-### Topics Covered
-
-1. Packages
-   - Package specification
-   - Package body
-   - Public and private elements
-   - Package execution and initialization
-   - Advantages of packages
-2. Triggers
-   - Definition and purpose
-   - Trigger components
-   - Types of triggers
-   - DML triggers
-   - Statement-level vs row-level triggers
-   - BEFORE vs AFTER triggers
-   - INSTEAD OF triggers
-   - DDL triggers
-   - Database/system triggers
-   - Compound triggers
-   - Enabling/disabling triggers
-   - Trigger restrictions and best practices
-3. Introduction to Objects
-   - Object-relational concepts
-   - Object types
-   - Attributes and methods
-   - Creating object types
-   - Storing objects
-   - Object tables
-   - Object views/references
-   - Manipulating objects
-   - Object inheritance
-   - Advantages and limitations
-
 ---
 
 # 1. Packages in PL/SQL

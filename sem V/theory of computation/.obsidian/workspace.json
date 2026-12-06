@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "section B/Context free Grammar and Languages.md",
+                "file": "section B/Turing Machines.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Context free Grammar and Languages"
+              "title": "Turing Machines"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "c71e71decd0087f4",
@@ -100,8 +99,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "section a/Finite Automata.md",
-                "collapseAll": false,
+                "file": "section B/Turing Machines.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "section a/Finite Automata.md",
+                "file": "section B/Turing Machines.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -171,11 +170,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 239.5,
     "collapsed": true
   },
   "left-ribbon": {
@@ -191,17 +191,18 @@
   },
   "active": "a045c7c6fbbb3f22",
   "lastOpenFiles": [
+    "section B/Cellular Automata.md",
+    "section A/Regular Expression and Languages.md",
+    "section B/Context free Grammar and Languages.md",
+    "section B/Pushdown Automata.md",
+    "section A/Finite Automata.md",
+    "section A/syllabus.md",
+    "section B/Turing Machines.md",
+    "section B/Properties of Context free languages.md",
     "section B/syllabus.md",
     "Untitled 1.canvas",
     "Untitled.base",
     "Untitled.canvas",
-    "section B/Context free Grammar and Languages.md",
-    "section A/syllabus.md",
-    "section B/Cellular Automata.md",
-    "section B/Turing Machines.md",
-    "section B/Pushdown Automata.md",
-    "section B/Properties of Context free languages.md",
-    "section A/Finite Automata.md",
     "section B",
     "section A/Sets, Relations and Languages.md"
   ]
